@@ -28,7 +28,8 @@ Power BI
 
 ## Screenshots
 
-<img width="1418" height="749" alt="image" src="https://github.com/user-attachments/assets/6956cd5f-77b8-447e-a939-c77f4ba58387" />
+<img width="1311" height="726" alt="image" src="https://github.com/user-attachments/assets/746c2573-d272-40c2-a271-be6d90eddca9" />
+
 
 
 ## Author
